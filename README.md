@@ -12,7 +12,7 @@ using JDK 26 & JavaFX27 to match the version used by the Gluon SceneBuilder appl
 
 ## Screenshots
 
-![image](https://github.com/cyberkeeper/CurrencyConverterJavaFX/assets/40637121/b46781c3-dfb2-42e9-8bff-be90a5233f3f)
+<img width="642" height="212" alt="image" src="https://github.com/user-attachments/assets/95a7cfd4-5055-41b2-80b8-fa9286666e96" />
 
 
 ## Requirements
