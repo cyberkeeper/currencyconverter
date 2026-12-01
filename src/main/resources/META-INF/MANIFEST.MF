@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Main-Class: uk.ac.nclan.myapp.Launcher
+Class-Path: javafx-fxml-21.0.6.jar javafx-base-21.0.6.jar javafx-base-21
+ .0.6-win.jar javafx-controls-21.0.6-win.jar javafx-fxml-21.0.6-win.jar 
+ javafx-graphics-21.0.6-win.jar javafx-controls-21.0.6.jar javafx-graphi
+ cs-21.0.6.jar
+
